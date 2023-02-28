@@ -1,6 +1,6 @@
 - [Home](Home)
 - [User Manual](User-Manual)
-  - [Why Use Roomies?](User-Manual:-Why-Use-Roomies%3F)
+  - [Why Use Roomies?](User-Manual\:-Why-Use-Roomies%3F)
   - [Signing Up](User-Manual:-Signing-Up)
   - [Browsing Roommates](User-Manual:-Roommate-Recommendations)
   - [Browsing Properties](User-Manual:-Browsing-Properties)
