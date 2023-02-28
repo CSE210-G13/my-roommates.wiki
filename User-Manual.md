@@ -1,1 +1,1 @@
-Welcome to Roomies!
+Welcome to Roomies! This section of the documentation explains how to use our webapp as a user. We're so happy you've decided to use our product!
