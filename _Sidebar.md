@@ -1,3 +1,11 @@
 - [Home](Home)
 - [User Manual](User-Manual)
-  - [Project Vision](Project-Vision)
+  - [Why Use Roomies?](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Why-Use-Roomies%3F)
+  - [Signing Up](User-Manual:-Signing-Up)
+  - [Browsing Roommates](User-Manual:-Roommate-Recommendations)
+  - [Browsing Properties](User-Manual:-Browsing-Properties)
+  - [Viewing Other User Profiles](User-Manual:-Viewing-Other-User-Profiles)
+  - [Viewing a Property](User-Manual:-Viewing-a-Property)
+  - [Viewing Connected Roommates, Requests and Properties](User-Manual:-Viewing-Connected-Roommates,-Requests-and-Properties)
+  - [Editing Your Profile](User-Manual:-Editing-Your-Profile)
+
