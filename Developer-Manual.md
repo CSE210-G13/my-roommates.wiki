@@ -1,0 +1,1 @@
+Welcome to Roomies! This part of the documentation explains how our code is organized and how to start developing on it.
