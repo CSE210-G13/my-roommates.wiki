@@ -11,3 +11,4 @@ You can access other user's profiles by clicking on them from the Roommates page
 ## Usage
 - On a profile page, you can click the "Request Roommate?" button to request a connection with that person. The button will say "Requested" when you have requested a connection, and it will say "Connected" if that person has accepted your request.
 - On a profile, you can view a user's basic information, lifestyle preferences, property preferences, the properties they are interested in, and any properties you and that person are both interested in.
+- You can browse through all of the properties they are interested in by clicking the left and right arrows.
