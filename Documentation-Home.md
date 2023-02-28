@@ -1,1 +1,0 @@
-Welcome to the my-roommates wiki! This is where we'll be keeping our documentation for our project.
