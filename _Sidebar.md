@@ -1,4 +1,3 @@
-- [Home](Home)
 - [User Manual](User-Manual)
   - [Why Use Roomies?](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Why-Use-Roomies%3F)
   - [Signing Up](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Signing-Up)
@@ -9,3 +8,16 @@
   - [Viewing Connected Roommates, Requests and Properties](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Viewing-Connected-Roommates,-Requests-and-Properties)
   - [Editing Your Profile](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Editing-Your-Profile)
 
+- [Developer Manual](Developer-Manual)
+  - Installation and Tech Stack Overview
+  - Frontend (React)
+    - Components
+      -
+      -
+      -
+    - Pages
+      -
+      -
+  - Backend (Firebase)
+    - Accessing Database
+    - Schema
