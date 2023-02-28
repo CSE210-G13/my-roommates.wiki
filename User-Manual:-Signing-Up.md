@@ -1,6 +1,6 @@
 When you first create an account, you'll need to sign in through Google and then enter your profile details. This will allow our system to make recommendations of potential roommates based on your interests.
 
-## Usage
+## How to Create an Account
 - First, if you are not logged in, you can click the login button at the top of any page in the UI.
 - You will be taken to a Google login page to sign in with your Google account. The page will look like this:
   - ![Screenshot from 2023-02-27 21-25-49](https://user-images.githubusercontent.com/47428697/221762007-ee6ffe51-0176-4983-bb53-6d7bbe59603e.png){width:300px}
