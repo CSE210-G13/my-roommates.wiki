@@ -12,12 +12,17 @@
   - Installation and Tech Stack Overview
   - Frontend (React)
     - Components
-      -
-      -
-      -
+      - EditProfile
+      - FirstTimeUserFlow
+      - NavBar
+      - UserProfile
     - Pages
-      -
-      -
+      - firstTimeUser
+      - profile
+      - property
+      - propertyInformation
+      - roommates
+      - viewProfile
   - Backend (Firebase)
     - Accessing Database
     - Schema
