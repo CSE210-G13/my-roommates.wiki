@@ -1,0 +1,1 @@
+Any Javascript file in the `pages` folder will be a route - for example, if you're hosting the website at `localhost:3000`, you can access the page that `roommates.js` creates by going to `localhost:3000/roommates`.
