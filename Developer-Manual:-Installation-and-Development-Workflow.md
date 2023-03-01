@@ -6,6 +6,17 @@ Our website uses [yarn classic](https://classic.yarnpkg.com/en/docs/install) as 
 
 When you have a terminal opened in this repo, running `yarn dev` will launch the website on your local machine. You can then access the website through your web browser. You can update the files, and the site will refresh once they are saved.
 
+## File Structure
+Any Javascript file in the `pages` folder will be a route - for example, if you're hosting the website at `localhost:3000`, you can access the page that `roommates.js` creates by going to `localhost:3000/roommates.js`.
+
+The `components` folder is used for modular React components that make up the pages.
+
+The `firebase` folder is for backend firebase code.
+
+The `constants` folder are for values used across the website to maintain consistency.
+
+The `styles` folder is used for css files that can be used in the files. This can mostly be ignored, since the Material UI components can have their css properties set directly in the code.
+
 ## Development Workflow
 
 When working on a new feature, create a new Github branch. We've been using a convention of `your name/feature`, for example `aidan/roommate-page`, to clearly label our branches and their features. Once you've completed the feature, make a pull request and assign someone to review it. The best person to review it is someone who has worked on a similar feature to ensure consistency, but feel free to request a review from anyone. If the person you request is ill-suited to review the code, they can forward the review to someone else. Once your code gets reviewed, if there are changes requested, implement the changes and request a re-review. Once your PR is approved, you are free to merge the PR into the main branch as long as they are no conflicts.
