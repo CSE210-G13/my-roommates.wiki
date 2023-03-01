@@ -5,4 +5,4 @@ The `roommates` page is where a logged in user can access their roommate recomme
 ## Components Used
 - [NavBar](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-NavBar)
 - [RoommateFilter](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-RoommateFilter)
-- [RoommateGrid]
+- [RoommateGrid](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-RoommateGrid)
