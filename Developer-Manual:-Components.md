@@ -1,0 +1,1 @@
+The React framework is designed around having modular, reusable components that we can use throughout our website. The majority of the components used are from the [Material UI](https://mui.com/material-ui/getting-started/overview/) component set, but we've also created our own personal components used in the website.
