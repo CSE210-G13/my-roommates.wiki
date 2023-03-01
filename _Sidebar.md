@@ -26,5 +26,5 @@
       - [profile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-Profile)
       - [property](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-property)
       - [propertyInformation](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-propertyInformation)
-      - roommates
+      - [roommates](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-roommates)
       - viewProfile
