@@ -18,7 +18,7 @@
       - [FirstTimeUserFlow](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-FirstTimeUserFlow)
       - [NavBar](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-NavBar)
       - [UserProfile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-UserProfile)
-      - PropertyFilter
+      - [PropertyFilter](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-PropertyFilter)
       - RoommateFilter
     - Pages
       - firstTimeUser
