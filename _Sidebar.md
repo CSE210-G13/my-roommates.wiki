@@ -13,8 +13,8 @@
   - [Tech Stack Overview](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Tech-Stack-Overview)
   - [Common Difficulties](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Common-Difficulties)
   - Frontend (React)
-    - Components
-      - EditProfile
+    - [Components](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components)
+      - [EditProfile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-EditProfile)
       - FirstTimeUserFlow
       - NavBar
       - UserProfile
