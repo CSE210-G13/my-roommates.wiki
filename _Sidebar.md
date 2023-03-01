@@ -21,7 +21,7 @@
       - [PropertyFilter](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-PropertyFilter)
       - [RoommateFilter](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-RoommateFilter)
     - Pages
-      - firstTimeUser
+      - [firstTimeUser](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-firstTimeUser)
       - profile
       - property
       - propertyInformation
