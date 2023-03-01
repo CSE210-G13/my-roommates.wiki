@@ -7,7 +7,7 @@ Our website uses [yarn classic](https://classic.yarnpkg.com/en/docs/install) as 
 When you have a terminal opened in this repo, running `yarn dev` will launch the website on your local machine. You can then access the website through your web browser. You can update the files, and the site will refresh once they are saved.
 
 ## File Structure
-Any Javascript file in the `pages` folder will be a route - for example, if you're hosting the website at `localhost:3000`, you can access the page that `roommates.js` creates by going to `localhost:3000/roommates`.
+The `pages` folder holds all accessible pages from the website. Any Javascript file in the `pages` folder will be a route - for example, if you're hosting the website at `localhost:3000`, you can access the page that `roommates.js` creates by going to `localhost:3000/roommates`.
 
 The `components` folder is used for modular React components that make up the pages.
 
