@@ -3,7 +3,7 @@ When you first create an account, you'll need to sign in through Google and then
 ## How to Create an Account
 - First, if you are not logged in, you can click the login button at the top of any page in the UI.
 - You will be taken to a Google login page to sign in with your Google account. The page will look like this:
-  - ![Screenshot from 2023-02-27 21-25-49](https://user-images.githubusercontent.com/47428697/221762007-ee6ffe51-0176-4983-bb53-6d7bbe59603e.png){width:300px}
+  - ![Screenshot from 2023-02-27 21-25-49](https://user-images.githubusercontent.com/47428697/221762007-ee6ffe51-0176-4983-bb53-6d7bbe59603e.png)
 - Once signed in through Google, you will go through a three-step form to create an account. First, we will ask for your personal information, such as name and school year, so other users can identify you.
   - ![Screenshot from 2023-02-27 21-27-28](https://user-images.githubusercontent.com/47428697/221762221-8f212edf-78a5-46b3-a33d-fa27f97d4d4b.png)
 - Next, we will ask for your lifestyle and habits, so we can find potential roommates similar to you.
