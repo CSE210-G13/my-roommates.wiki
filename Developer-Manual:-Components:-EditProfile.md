@@ -1,5 +1,5 @@
 ```javascript
-import EditProfile from "@/components/EditProfile
+import EditProfile from "@/components/EditProfile/EditProfile.js"
 ```
 
 The `EditProfile` component is a layout of three smaller components, each of which take a specific part of the user profile and synchronize any changes with Firebase. This component is currently only used in the `profile` page to view and edit the logged in user's information.
