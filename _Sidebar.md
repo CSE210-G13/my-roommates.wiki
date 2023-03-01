@@ -15,7 +15,7 @@
   - Frontend (React)
     - [Components](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components)
       - [EditProfile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-EditProfile)
-      - FirstTimeUserFlow
+      - [FirstTimeUserFlow](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-FirstTimeUserFlow)
       - NavBar
       - UserProfile
       - PropertyFilter
