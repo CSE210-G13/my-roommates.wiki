@@ -1,3 +1,6 @@
+## Adding a Library
+Run `yarn add <name-of-library>`. Do not run `npm add`, as we're using `yarn` and this will add unwanted files like `package-lock.json`. This will change the `yarn.lock` file, please commit the changes.
+
 ## yarn.lock
 
 The `yarn.lock` file is an internal file used by `yarn`, our package manager, to manage files. If you have a merge conflict when merging your branch with main, you can run `yarn install` to resolve the merge conflict automatically.
