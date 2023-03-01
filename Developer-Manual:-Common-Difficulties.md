@@ -1,5 +1,5 @@
 ## Adding a Library
-Run `yarn add <name-of-library>`. Do not run `npm add`, as we're using `yarn` and this will add unwanted files like `package-lock.json`. This will change the `yarn.lock` file, please commit the changes.
+Run `yarn add <name-of-library>`. Do not run `npm add`, as we're using `yarn` and this will add unwanted files like `package-lock.json`. This will change the `yarn.lock` file, please commit the changes so we can all maintain the same dependencies.
 
 ## yarn.lock
 
