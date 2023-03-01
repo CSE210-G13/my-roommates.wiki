@@ -27,6 +27,3 @@
       - propertyInformation
       - roommates
       - viewProfile
-  - Backend (Firebase)
-    - Accessing Database
-    - Schema
