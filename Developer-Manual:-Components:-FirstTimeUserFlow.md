@@ -1,0 +1,1 @@
+The FirstTimeUserFlow is a component that creates a three step form for user signup. It's designed to receive the information for a user's profile and send it to the database. It doesn't require any props, although it does assume the user is logged in.
