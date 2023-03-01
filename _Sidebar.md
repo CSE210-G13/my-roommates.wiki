@@ -18,8 +18,8 @@
       - FirstTimeUserFlow
       - NavBar
       - UserProfile
-      - propertyFilter
-      - roommateFilter
+      - PropertyFilter
+      - RoommateFilter
     - Pages
       - firstTimeUser
       - profile
