@@ -1,4 +1,4 @@
-Writing test case for User liked properties functionality for the following scenario:
+Writing test case for user liked properties functionality for the following scenario:
 
 * ✓ Add property preference for the user.
 * ✓ Get the userID list from propertyID.
