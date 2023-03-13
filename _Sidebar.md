@@ -29,4 +29,10 @@
       - [roommates](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-roommates)
       - [viewProfile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-viewProfile)
   - Backend (React, firebase)
-    - [DatabaseSchema](https://github.com/CSE210-G13/my-roommates/wiki/Database-Schema)
+    - [Database Schema](https://github.com/CSE210-G13/my-roommates/wiki/Database-Schema)
+    - [Backend Testing]
+      - [User Prefernce](https://github.com/CSE210-G13/my-roommates/wiki/User-liked-properties-functionality)
+      - [Property Information](https://github.com/CSE210-G13/my-roommates/wiki/test-properties-functionality)
+      - [User Request](https://github.com/CSE210-G13/my-roommates/wiki/Test-user-request-functionality)
+      - [User Inforamtion](https://github.com/CSE210-G13/my-roommates/wiki/Test-user-Information-functionality)
+
