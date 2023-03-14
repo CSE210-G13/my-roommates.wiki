@@ -36,3 +36,4 @@
       - [Property Information](https://github.com/CSE210-G13/my-roommates/wiki/test-properties-functionality)
       - [User Request](https://github.com/CSE210-G13/my-roommates/wiki/Test-user-request-functionality)
       - [User Inforamtion](https://github.com/CSE210-G13/my-roommates/wiki/Test-user-Information-functionality)
+  - [Scenario Testing](https://github.com/CSE210-G13/my-roommates/wiki/Scenario-Testing)
