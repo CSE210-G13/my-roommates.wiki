@@ -1,7 +1,7 @@
 On the Properties page, you can browse through properties, filter them by your requirements, and then view or save them.
 
 ## Design
-![Screenshot from 2023-02-28 08-39-29](https://user-images.githubusercontent.com/47428697/221918815-8e1b2d25-d968-4936-b697-692cf4bbb28e.png)
+![Screenshot from 2023-02-28 08-39-29](https://user-images.githubusercontent.com/47428697/225246052-b10f6e6e-441b-4822-8f6a-9b7a722dd00a.png)
 
 ## How to Get Here
 You can always access this page by clicking the "Properties" button on the top navigation bar.
