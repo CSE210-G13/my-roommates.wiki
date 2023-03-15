@@ -1,4 +1,4 @@
-![properties](https://user-images.githubusercontent.com/47428697/225245927-7271ed8f-f309-41aa-8843-dfd48a886f8b.png)
+![properties](https://user-images.githubusercontent.com/47428697/225246052-b10f6e6e-441b-4822-8f6a-9b7a722dd00a.png)
 
 The Property page is where users can view and filter properties. It's located at `index.js`, because that will make this page appear as the home page.
 
