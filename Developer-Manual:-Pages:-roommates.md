@@ -1,4 +1,4 @@
-![roommates](https://user-images.githubusercontent.com/47428697/222225354-5c856f0c-e4d3-4aad-8918-635581591f1a.png)
+![Roommate Suggestions](https://user-images.githubusercontent.com/47428697/225246292-98b7e9e1-334d-4917-9d58-7b93d81dfcbf.png)
 
 The `roommates` page is where a logged in user can access their roommate recommendations. It is accessible via the NavBar.
 
