@@ -12,7 +12,7 @@
   - [Installation and Development Workflow](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Installation-and-Development-Workflow)
   - [Tech Stack Overview](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Tech-Stack-Overview)
   - [Common Difficulties](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Common-Difficulties)
-  - [Future Scope](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Future-Scope)
+  - [Future Features](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Future-Features)
   - Frontend (React)
     - [Initial Design](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Initial-Design)
     - [Components](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components)
