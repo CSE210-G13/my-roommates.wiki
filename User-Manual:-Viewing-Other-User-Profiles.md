@@ -1,7 +1,7 @@
 You can view other user's profiles to see their preferences and lifestyle, and then request to connect with them.
 
 ## Design
-![Profile](https://user-images.githubusercontent.com/47428697/221919519-d5f99495-40ba-464b-9712-5f1d2cdd328c.png)
+![Profile](https://user-images.githubusercontent.com/47428697/225246498-490c6bb6-5b91-416d-aba1-26bbcc5f6575.png)
 
 Note: the property cards at the bottom of the profile are a work in progress!
 
