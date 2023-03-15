@@ -3,8 +3,6 @@ Our main page is the roommate suggestion page, where you can browse through room
 ## Design
 ![roommates](https://user-images.githubusercontent.com/47428697/225246292-98b7e9e1-334d-4917-9d58-7b93d81dfcbf.png)
 
-Note: this page is currently a work in progress, and the documentation will be updated.
-
 ## How to Get Here
 You can always return to this page by selecting the "Roommates" button on the top navigation bar.
 
