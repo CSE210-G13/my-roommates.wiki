@@ -6,3 +6,4 @@ The property displaying logic is not within a component - the logic is in the pa
 
 ## Components Used
 - [NavBar](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-NavBar)
+- [RoommateGrid](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-RoommateGrid)
