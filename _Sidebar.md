@@ -11,6 +11,7 @@
 - [Developer Manual](Developer-Manual)
   - [Installation and Development Workflow](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Installation-and-Development-Workflow)
   - [Tech Stack Overview](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Tech-Stack-Overview)
+  - [System Architecture](https://github.com/CSE210-G13/my-roommates/wiki/System-Architecture)
   - [Common Difficulties](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Common-Difficulties)
   - [Future Features](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Future-Features)
   - Frontend (React)
@@ -31,7 +32,6 @@
       - [roommates](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-roommates)
       - [viewProfile](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Pages:-viewProfile)
   - Backend (React, firebase)
-    - [System Architecture](https://github.com/CSE210-G13/my-roommates/wiki/System-Architecture)
     - [Database Schema](https://github.com/CSE210-G13/my-roommates/wiki/Database-Schema)
     - Backend Testing
       - [User Preference](https://github.com/CSE210-G13/my-roommates/wiki/Test-user-liked-properties-functionality)
