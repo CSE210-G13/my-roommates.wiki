@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/47428697/221919519-d5f99495-40ba-464b-9712-5f1d2cdd328c.png)
+![profile](https://user-images.githubusercontent.com/47428697/225246498-490c6bb6-5b91-416d-aba1-26bbcc5f6575.png)
+
 
 The `viewProfile` page displays information about a user. Right now it is statically referring to one user, but we are in progress to include dynamic routing to load and display any profile.
 
