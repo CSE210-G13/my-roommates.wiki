@@ -1,7 +1,7 @@
 Our main page is the roommate suggestion page, where you can browse through roommmates suggested by our system.
 
 ## Design
-![roommates](https://user-images.githubusercontent.com/47428697/222225354-5c856f0c-e4d3-4aad-8918-635581591f1a.png)
+![roommates](https://user-images.githubusercontent.com/47428697/225246292-98b7e9e1-334d-4917-9d58-7b93d81dfcbf.png)
 
 Note: this page is currently a work in progress, and the documentation will be updated.
 
