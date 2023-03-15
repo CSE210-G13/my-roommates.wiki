@@ -9,7 +9,7 @@
   - [Editing Your Profile](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Editing-Your-Profile)
 
 - [Developer Manual](Developer-Manual)
-  - [Installation and Development Workflow](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Installation-and-Development-Workflow)
+  - [Installation and Development Workflow/Testing](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Installation-and-Development-Workflow)
   - [Tech Stack Overview](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Tech-Stack-Overview)
   - [System Architecture](https://github.com/CSE210-G13/my-roommates/wiki/System-Architecture)
   - [Common Difficulties](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Common-Difficulties)
