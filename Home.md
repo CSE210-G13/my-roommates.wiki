@@ -1,1 +1,1 @@
-Welcome to the my-roommates wiki! See the sidebar to the left to view our documentation.
+Welcome to the my-roommates wiki! See the sidebar to the right to view our documentation.
