@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/47428697/221920436-9cb0e6a2-6de1-44ba-bf83-c0364aa2d4bd.png)
+![propInfo](https://user-images.githubusercontent.com/47428697/225246172-3dbb98e3-a1c6-493f-ba4b-10157cf9dfd9.png)
+
 
 The `property/uid` page displays information about a property. It uses [NextJS's dynamic routing](https://nextjs.org/docs/routing/dynamic-routes) to make this page accessible for any property. A url `roomies.com/property/12345` will access the property with uid `12345` in the database and display it.
 
