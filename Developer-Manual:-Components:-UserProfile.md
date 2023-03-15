@@ -21,9 +21,8 @@ This component renders the User's lifestyle and habits.
 This component renders the User's property preferences.
 
 ### PropertyCarousel
-![Carousel](https://user-images.githubusercontent.com/47428697/222219494-02e4be14-e2dd-448f-96f5-3c7a8a7e372e.png)
+![Carousel](https://user-images.githubusercontent.com/47428697/224435792-9760032e-9f72-4a94-ad7f-3c11bce91030.png)
 
-This component takes in a list of components, and renders them into a Carousel with a title. This will take in a list of properties and render them into small cards.
+This component takes in a list of properties, and renders them into a Carousel of PropertyCards.
 
 The rest of the components are small utility components.
-
