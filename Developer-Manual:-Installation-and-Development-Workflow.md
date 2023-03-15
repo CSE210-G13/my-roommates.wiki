@@ -19,4 +19,11 @@ The `styles` folder is used for css files that can be used in the files. This ca
 
 ## Development Workflow
 
-When working on a new feature, create a new Github branch. We've been using a convention of `your name/feature`, for example `aidan/roommate-page`, to clearly label our branches and their features. Once you've completed the feature, run `yarn lint` to ensure there aren't any errors, then make a pull request and assign someone to review it. The best person to review it is someone who has worked on a similar feature to ensure consistency, but feel free to request a review from anyone. If the person you request is ill-suited to review the code, they can forward the review to someone else. Once your code gets reviewed, if there are changes requested, implement the changes and request a re-review. Once your PR is approved, you are free to merge the PR into the main branch as long as they are no conflicts.
+When working on a new feature:
+- Create a new Github branch. We've been using a convention of `your name/feature`, for example `aidan/roommate-page`, to clearly label our branches and their features.
+- Once you've completed the feature, run `yarn lint` to ensure there aren't any errors, then make a pull request.
+- Once you make a pull request, your branch will be automatically deployed on [Vercel](https://vercel.com/). This ensures that your branch does not have errors and can be deployed, and also allows anyone to click a URL and see your changes without having to build it on your own. If the Vercel deployment fails, look into the Vercel logs. If it's an error in your code, please fix and make a new commit. If it's an error with Vercel, contact the rest of the team and we'll look into it!
+- The test suite will also run on your PR. If your code causes a test to fail, please check your behavior. Please also consider adding tests for any changes you are currently making to keep our code coverage high.
+- Assign someone to review it. The best person to review it is someone who has worked on a similar feature to ensure consistency, but if you don't know who that is, feel free to request a review from anyone. If the person you request is ill-suited to review the code, they can forward the review to someone else.
+- Once your code gets reviewed, if there are changes requested, implement the changes and request a re-review.
+- Once your PR is approved, you are free to merge the PR into the main branch as long as they are no conflicts. We've defaulted towards squash-and-merge as our merge approach to keep our merge history clean.
