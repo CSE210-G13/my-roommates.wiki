@@ -5,7 +5,7 @@
   - [Browsing Properties](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Browsing-Properties)
   - [Viewing Other User Profiles](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Viewing-Other-User-Profiles)
   - [Viewing a Property](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Viewing-a-Property)
-  - [Viewing Connected Roommates, Requests and Properties](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Viewing-Connected-Roommates,-Requests-and-Properties)
+  - [Viewing Connected Roommates and Requests](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Viewing-Connected-Roommates-and-Requests)
   - [Editing Your Profile](https://github.com/CSE210-G13/my-roommates/wiki/User-Manual:-Editing-Your-Profile)
 
 - [Developer Manual](Developer-Manual)
