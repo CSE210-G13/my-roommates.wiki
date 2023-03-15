@@ -2,8 +2,7 @@
 
 The Property page is where users can view and filter properties.
 
-The Property layout grid is not a component - the code is within this page.
-
 ## Components Used
 - [NavBar](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-NavBar)
 - [PropertyFilter](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-PropertyFilter)
+- [PropertyCard](https://github.com/CSE210-G13/my-roommates/wiki/Developer-Manual:-Components:-PropertyCard)
