@@ -1,5 +1,6 @@
-```javascript```
+```javascript
 import FriendList from '@/components/FriendRequest';
+```
 
 ![](https://user-images.githubusercontent.com/42155661/224597842-f470722a-3417-419f-af38-7c9c114c65af.png)
 
