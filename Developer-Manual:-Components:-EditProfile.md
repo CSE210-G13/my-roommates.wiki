@@ -7,7 +7,7 @@ The `EditProfile` component is a layout of three smaller components, each of whi
 ## `EditPersonalInformationForm`
 ![Screenshot from 2023-03-01 01-55-24](https://user-images.githubusercontent.com/47428697/222105879-f1d67a1b-da0b-40f6-ac0c-ef8ea98ac591.png)
 
-The `EditPersonalInformationForm` contains the form to edit personal information like names and contact info.
+The `EditPersonalInformationForm` contains the form to edit personal information like names and contact info. It is further divided into `ContactInfo` and `EditProfile` subcomponents.
 
 ## `EditRoommatePrefForm`
 ![Screenshot from 2023-03-01 01-55-36](https://user-images.githubusercontent.com/47428697/222107181-c9b9c155-b601-41f9-80dd-621761bd7451.png)
