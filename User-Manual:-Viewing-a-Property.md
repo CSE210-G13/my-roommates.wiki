@@ -1,7 +1,7 @@
 On a property page, you can view all the details for a property, save it, and see other users who are interested in that property.
 
 ## Design
-![Property](https://user-images.githubusercontent.com/47428697/221920436-9cb0e6a2-6de1-44ba-bf83-c0364aa2d4bd.png)
+![Property](https://user-images.githubusercontent.com/47428697/225246172-3dbb98e3-a1c6-493f-ba4b-10157cf9dfd9.png)
 
 ## How to Get Here
 You can get to a property page by clicking on it from the Browsing Properties page, by going to your saved properties and clicking on one, or by clicking a property that was on a user's profile.
